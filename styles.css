@@ -1243,91 +1243,42 @@ code {
 }
 
 /* ==========================================================================
-   06 // Sticky Stacking Case Study Showcase (#work) — Cool Dim Off-White Theme
+   06 // Sticky Stacking Case Study Showcase (#work)
+   Pure dark canvas + cool dim off-white stacking deck cards (AW Media style)
    ========================================================================== */
 .section-work {
   position: relative;
   padding: 110px 0;
-  background: linear-gradient(180deg, #dfe4ea 0%, #e6eaef 50%, #d9dfe6 100%);
-  color: #11161d;
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
-  border-bottom: 1px solid rgba(17, 22, 29, 0.12);
+  background: transparent;
+  color: var(--ink);
 }
 
-.section-work .display,
-.section-work .stack-title,
-.section-work .rail-title,
-.section-work .rail-meta h4 {
-  color: #11161d;
+.section-work > .container > .section-head-split .display,
+.section-work .rail-header .rail-title {
+  color: var(--ink);
 }
 
-.section-work .chrome {
-  background: linear-gradient(180deg, #11161d 8%, #3a4452 55%, #5b6778 96%);
+.section-work > .container > .section-head-split .chrome,
+.section-work .rail-header .chrome {
+  background: linear-gradient(180deg, #ffffff 8%, #d4d4d9 46%, #8a8a90 96%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-.section-work .eyebrow,
-.section-work .si-unit {
-  color: rgba(17, 22, 29, 0.54);
+.section-work > .container > .section-head-split .eyebrow,
+.section-work .rail-header .eyebrow {
+  color: var(--ink-3);
 }
 
-.section-work .e-dot,
-.section-work .pulse-dot {
-  background: #11161d;
-  box-shadow: 0 0 10px rgba(17, 22, 29, 0.35);
+.section-work > .container > .section-head-split .e-dot,
+.section-work .rail-header .e-dot {
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.85);
 }
 
-.section-work .head-blurb,
-.section-work .stack-desc,
-.section-work .si-label,
-.section-work .si-bar-meta,
-.section-work .si-note,
-.section-work .d-sub,
-.section-work .d-steps,
-.section-work .codveda-bullets li,
-.section-work .rail-meta p {
-  color: rgba(17, 22, 29, 0.74);
-}
-
-.section-work .stack-desc strong,
-.section-work .codveda-bullets strong,
-.section-work .si-bar-meta strong,
-.section-work .d-steps span {
-  color: #11161d;
-}
-
-.section-work code {
-  background: rgba(17, 22, 29, 0.08);
-  border-color: rgba(17, 22, 29, 0.14);
-  color: #11161d;
-}
-
-.section-work .btn-solid {
-  color: #f4f6f9;
-  background: linear-gradient(180deg, #1e2530 0%, #0e131a 100%);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 12px 30px -10px rgba(17, 22, 29, 0.42);
-}
-
-.section-work .btn-solid:hover {
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.26),
-    0 16px 36px -8px rgba(17, 22, 29, 0.55);
-}
-
-.section-work .btn-glass {
-  color: #11161d;
-  background: rgba(255, 255, 255, 0.52);
-  border: 1px solid rgba(17, 22, 29, 0.18);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
-}
-
-.section-work .btn-glass:hover {
-  background: rgba(255, 255, 255, 0.82);
-  border-color: rgba(17, 22, 29, 0.34);
+.section-work > .container > .section-head-split .head-blurb {
+  color: var(--ink-2);
 }
 
 .section-head-split {
@@ -1347,25 +1298,102 @@ code {
 .stack {
   display: flex;
   flex-direction: column;
-  gap: 36px;
+  gap: 38px;
 }
 
 .stack-card {
   position: sticky;
-  top: calc(86px + var(--i, 0) * 18px);
+  top: calc(82px + var(--i, 0) * 18px);
   border-radius: var(--r-xl);
-  padding: clamp(24px, 3.6vw, 44px);
-  background: linear-gradient(180deg, rgba(244, 246, 249, 0.94) 0%, rgba(227, 232, 239, 0.96) 100%);
-  border: 1px solid rgba(17, 22, 29, 0.12);
+  padding: clamp(26px, 3.8vw, 48px);
+  background: linear-gradient(180deg, #f3f5f7 0%, #e7ebef 100%);
+  color: #11161d;
+  border: 1px solid rgba(255, 255, 255, 0.65);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.85),
-    0 24px 60px -22px rgba(17, 22, 29, 0.22);
+    inset 0 1px 0 #ffffff,
+    0 32px 80px -24px rgba(0, 0, 0, 0.72);
+  transform-origin: center top;
+  will-change: transform, filter;
+  transition: transform 0.2s ease-out, filter 0.2s ease-out;
+}
+
+/* Subtle cool dim off-white variation per card (like AW Media's stacked deck) */
+.stack-card:nth-child(2) {
+  background: linear-gradient(180deg, #ecefed 0%, #e1e6e3 100%);
+}
+
+.stack-card:nth-child(3) {
+  background: linear-gradient(180deg, #eef0f4 0%, #e2e6ed 100%);
+}
+
+.stack-card .display,
+.stack-card .stack-title {
+  color: #11161d;
+}
+
+.stack-card .eyebrow,
+.stack-card .si-unit {
+  color: rgba(17, 22, 29, 0.54);
+}
+
+.stack-card .e-dot {
+  background: #11161d;
+  box-shadow: none;
+}
+
+.stack-card .stack-desc,
+.stack-card .si-label,
+.stack-card .si-bar-meta,
+.stack-card .si-note,
+.stack-card .d-sub,
+.stack-card .d-steps,
+.stack-card .codveda-bullets li {
+  color: rgba(17, 22, 29, 0.74);
+}
+
+.stack-card .stack-desc strong,
+.stack-card .codveda-bullets strong,
+.stack-card .si-bar-meta strong,
+.stack-card .d-steps span {
+  color: #11161d;
+}
+
+.stack-card code {
+  background: rgba(17, 22, 29, 0.08);
+  border-color: rgba(17, 22, 29, 0.14);
+  color: #11161d;
+}
+
+.stack-card .btn-solid {
+  color: #f4f6f9;
+  background: linear-gradient(180deg, #1d242e 0%, #0d1218 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 12px 28px -10px rgba(17, 22, 29, 0.45);
+}
+
+.stack-card .btn-solid:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 16px 34px -8px rgba(17, 22, 29, 0.55);
+}
+
+.stack-card .btn-glass {
+  color: #11161d;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(17, 22, 29, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.stack-card .btn-glass:hover {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(17, 22, 29, 0.34);
 }
 
 .stack-card.sheen-card::after {
   background: radial-gradient(
     340px circle at var(--mx, 50%) var(--my, -20%),
-    rgba(255, 255, 255, 0.55),
+    rgba(255, 255, 255, 0.48),
     rgba(255, 255, 255, 0) 70%
   );
 }
@@ -1385,14 +1413,20 @@ code {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
-  background: rgba(17, 22, 29, 0.06);
-  border: 1px solid rgba(17, 22, 29, 0.16);
-  color: #11161d;
+  background: rgba(17, 22, 29, 0.48);
+  border: 1px solid rgba(17, 22, 29, 0.14);
+  backdrop-filter: blur(12px);
+  color: #ffffff;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.15em;
+}
+
+.live-badge .pulse-dot {
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
 }
 
 .stack-body {
@@ -1411,7 +1445,6 @@ code {
 }
 
 .stack-desc {
-  color: rgba(17, 22, 29, 0.74);
   margin-bottom: 22px;
   font-size: 16.5px;
 }
@@ -1441,9 +1474,9 @@ code {
 .stack-interactive {
   padding: 26px;
   border-radius: var(--r-lg);
-  background: rgba(17, 22, 29, 0.04);
+  background: rgba(17, 22, 29, 0.045);
   border: 1px solid rgba(17, 22, 29, 0.1);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -1465,12 +1498,12 @@ code {
 }
 
 .si-tab {
-  background: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.62);
   border: 1px solid rgba(17, 22, 29, 0.14);
   padding: 6px 12px;
   border-radius: 999px;
   font-size: 11.5px;
-  color: rgba(17, 22, 29, 0.72);
+  color: rgba(17, 22, 29, 0.74);
   cursor: pointer;
   transition: all 0.2s var(--ease);
 }
@@ -1501,7 +1534,7 @@ code {
   font-size: 44px;
 }
 
-.section-work .stat-num {
+.stack-card .stat-num {
   background: linear-gradient(180deg, #11161d 10%, #3a4452 58%, #5b6778 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -1555,7 +1588,7 @@ code {
 .d-cell {
   padding: 18px;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.56);
+  background: rgba(255, 255, 255, 0.62);
   border: 1px solid rgba(17, 22, 29, 0.1);
   display: flex;
   flex-direction: column;
@@ -2317,18 +2350,15 @@ code {
   display: grid;
   place-items: center;
   font-size: 16px;
-  color: #11161d;
-  background: rgba(255, 255, 255, 0.56);
-  border: 1px solid rgba(17, 22, 29, 0.16);
-  box-shadow: 0 8px 20px -10px rgba(17, 22, 29, 0.2);
+  color: var(--ink);
   cursor: pointer;
   transition: all 0.25s var(--ease);
 }
 
 .rail-btn:hover {
-  background: #11161d;
-  color: #f4f6f9;
-  border-color: #11161d;
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
 }
 
 .rail {
@@ -2357,37 +2387,29 @@ code {
   scroll-snap-align: start;
   border-radius: var(--r-lg);
   padding: 16px;
-  background: linear-gradient(180deg, rgba(246, 248, 251, 0.92) 0%, rgba(230, 235, 241, 0.95) 100%);
-  border: 1px solid rgba(17, 22, 29, 0.12);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    0 14px 36px -18px rgba(17, 22, 29, 0.22);
   display: flex;
   flex-direction: column;
   gap: 16px;
-  transition: transform 0.32s var(--ease), border-color 0.32s var(--ease), box-shadow 0.32s var(--ease);
+  transition: transform 0.32s var(--ease), border-color 0.32s var(--ease);
 }
 
 .rail-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(17, 22, 29, 0.28);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 20px 44px -18px rgba(17, 22, 29, 0.3);
+  border-color: rgba(255, 255, 255, 0.32);
 }
 
 .rail-thumb {
   aspect-ratio: 4 / 3;
   border-radius: 16px;
   background:
-    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.14), rgba(11, 15, 21, 0.94) 75%),
-    #10151c;
-  border: 1px solid rgba(17, 22, 29, 0.18);
+    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.92) 75%),
+    #08080a;
+  border: 1px solid var(--line);
   padding: 20px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  filter: brightness(0.92);
+  filter: brightness(0.84);
   transition: filter 0.32s var(--ease), transform 0.32s var(--ease);
 }
 
@@ -2398,14 +2420,7 @@ code {
 .rail-badge {
   font-size: 10.5px;
   letter-spacing: 0.14em;
-  color: rgba(245, 245, 247, 0.56);
-}
-
-.section-work .rail-thumb .stat-num {
-  background: linear-gradient(180deg, #ffffff 10%, #cfd5de 55%, #8a94a3 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--ink-3);
 }
 
 .rail-metric {
@@ -2415,7 +2430,7 @@ code {
 .rail-metric-sub {
   font-size: 10.5px;
   letter-spacing: 0.12em;
-  color: rgba(245, 245, 247, 0.72);
+  color: var(--ink-2);
 }
 
 .rail-meta h4 {

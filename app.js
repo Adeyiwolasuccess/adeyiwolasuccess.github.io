@@ -87,6 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const stepCounter = document.getElementById("stepCounter");
   const stepProgressFill = document.getElementById("stepProgressFill");
   const tiltDevice = document.getElementById("tiltDevice");
+  const stackCards = document.querySelectorAll(".stack-card");
 
   function onScrollUpdate() {
     const vh = window.innerHeight;
@@ -132,6 +133,25 @@ document.addEventListener("DOMContentLoaded", () => {
       const stepCode = stepCards[activeIndex].getAttribute("data-step") || "01";
       stepCounter.textContent = stepCode;
       stepProgressFill.style.width = `${((activeIndex + 1) / stepCards.length) * 100}%`;
+    }
+
+    // 4. Sticky stacking deck scale & dim (AW Media Case Studies effect)
+    if (stackCards.length > 1) {
+      stackCards.forEach((card, idx) => {
+        if (idx === stackCards.length - 1 || window.innerWidth <= 720) {
+          card.style.transform = "";
+          card.style.filter = "";
+          return;
+        }
+        const nextCard = stackCards[idx + 1];
+        const cardRect = card.getBoundingClientRect();
+        const nextRect = nextCard.getBoundingClientRect();
+        const overlap = Math.max(0, Math.min(1, (cardRect.bottom - nextRect.top) / cardRect.height));
+        const scale = 1 - overlap * 0.055;
+        const brightness = 1 - overlap * 0.45;
+        card.style.transform = `scale(${scale.toFixed(3)})`;
+        card.style.filter = `brightness(${brightness.toFixed(3)})`;
+      });
     }
   }
 
