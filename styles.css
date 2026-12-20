@@ -1243,10 +1243,91 @@ code {
 }
 
 /* ==========================================================================
-   06 // Sticky Stacking Case Study Showcase (#work)
+   06 // Sticky Stacking Case Study Showcase (#work) — Cool Dim Off-White Theme
    ========================================================================== */
 .section-work {
+  position: relative;
   padding: 110px 0;
+  background: linear-gradient(180deg, #dfe4ea 0%, #e6eaef 50%, #d9dfe6 100%);
+  color: #11161d;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid rgba(17, 22, 29, 0.12);
+}
+
+.section-work .display,
+.section-work .stack-title,
+.section-work .rail-title,
+.section-work .rail-meta h4 {
+  color: #11161d;
+}
+
+.section-work .chrome {
+  background: linear-gradient(180deg, #11161d 8%, #3a4452 55%, #5b6778 96%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-work .eyebrow,
+.section-work .si-unit {
+  color: rgba(17, 22, 29, 0.54);
+}
+
+.section-work .e-dot,
+.section-work .pulse-dot {
+  background: #11161d;
+  box-shadow: 0 0 10px rgba(17, 22, 29, 0.35);
+}
+
+.section-work .head-blurb,
+.section-work .stack-desc,
+.section-work .si-label,
+.section-work .si-bar-meta,
+.section-work .si-note,
+.section-work .d-sub,
+.section-work .d-steps,
+.section-work .codveda-bullets li,
+.section-work .rail-meta p {
+  color: rgba(17, 22, 29, 0.74);
+}
+
+.section-work .stack-desc strong,
+.section-work .codveda-bullets strong,
+.section-work .si-bar-meta strong,
+.section-work .d-steps span {
+  color: #11161d;
+}
+
+.section-work code {
+  background: rgba(17, 22, 29, 0.08);
+  border-color: rgba(17, 22, 29, 0.14);
+  color: #11161d;
+}
+
+.section-work .btn-solid {
+  color: #f4f6f9;
+  background: linear-gradient(180deg, #1e2530 0%, #0e131a 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 12px 30px -10px rgba(17, 22, 29, 0.42);
+}
+
+.section-work .btn-solid:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 16px 36px -8px rgba(17, 22, 29, 0.55);
+}
+
+.section-work .btn-glass {
+  color: #11161d;
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(17, 22, 29, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.section-work .btn-glass:hover {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(17, 22, 29, 0.34);
 }
 
 .section-head-split {
@@ -1274,8 +1355,19 @@ code {
   top: calc(86px + var(--i, 0) * 18px);
   border-radius: var(--r-xl);
   padding: clamp(24px, 3.6vw, 44px);
-  background: linear-gradient(180deg, #111114 0%, #070709 100%);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(244, 246, 249, 0.94) 0%, rgba(227, 232, 239, 0.96) 100%);
+  border: 1px solid rgba(17, 22, 29, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 24px 60px -22px rgba(17, 22, 29, 0.22);
+}
+
+.stack-card.sheen-card::after {
+  background: radial-gradient(
+    340px circle at var(--mx, 50%) var(--my, -20%),
+    rgba(255, 255, 255, 0.55),
+    rgba(255, 255, 255, 0) 70%
+  );
 }
 
 .stack-card-top {
@@ -1286,7 +1378,7 @@ code {
   gap: 12px;
   padding-bottom: 22px;
   margin-bottom: 28px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid rgba(17, 22, 29, 0.1);
 }
 
 .live-badge {
@@ -1295,8 +1387,9 @@ code {
   gap: 8px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--line-strong);
+  background: rgba(17, 22, 29, 0.06);
+  border: 1px solid rgba(17, 22, 29, 0.16);
+  color: #11161d;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -1318,7 +1411,7 @@ code {
 }
 
 .stack-desc {
-  color: var(--ink-2);
+  color: rgba(17, 22, 29, 0.74);
   margin-bottom: 22px;
   font-size: 16.5px;
 }
@@ -1334,9 +1427,9 @@ code {
   padding: 6px 14px;
   border-radius: 999px;
   font-size: 12.5px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--line);
-  color: var(--ink-2);
+  background: rgba(17, 22, 29, 0.06);
+  border: 1px solid rgba(17, 22, 29, 0.12);
+  color: rgba(17, 22, 29, 0.78);
 }
 
 .stack-actions {
@@ -1348,7 +1441,9 @@ code {
 .stack-interactive {
   padding: 26px;
   border-radius: var(--r-lg);
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(17, 22, 29, 0.04);
+  border: 1px solid rgba(17, 22, 29, 0.1);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -1370,21 +1465,21 @@ code {
 }
 
 .si-tab {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(17, 22, 29, 0.14);
   padding: 6px 12px;
   border-radius: 999px;
   font-size: 11.5px;
-  color: var(--ink-2);
+  color: rgba(17, 22, 29, 0.72);
   cursor: pointer;
   transition: all 0.2s var(--ease);
 }
 
 .si-tab.active,
 .si-tab:hover {
-  background: #ffffff;
-  color: #000000;
-  border-color: #ffffff;
+  background: #11161d;
+  color: #f4f6f9;
+  border-color: #11161d;
   font-weight: 600;
 }
 
@@ -1393,13 +1488,12 @@ code {
   justify-content: space-between;
   align-items: flex-end;
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid rgba(17, 22, 29, 0.1);
 }
 
 .si-label {
   display: block;
   font-size: 12px;
-  color: var(--ink-2);
   margin-bottom: 4px;
 }
 
@@ -1407,9 +1501,15 @@ code {
   font-size: 44px;
 }
 
+.section-work .stat-num {
+  background: linear-gradient(180deg, #11161d 10%, #3a4452 58%, #5b6778 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .si-unit {
   font-size: 11px;
-  color: var(--ink-3);
   letter-spacing: 0.14em;
 }
 
@@ -1423,29 +1523,27 @@ code {
   display: flex;
   justify-content: space-between;
   font-size: 12px;
-  color: var(--ink-2);
   margin-bottom: 5px;
 }
 
 .si-track {
   height: 7px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.09);
+  background: rgba(17, 22, 29, 0.12);
   overflow: hidden;
 }
 
 .si-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #8a8a90 0%, #ffffff 100%);
+  background: linear-gradient(90deg, #526071 0%, #11161d 100%);
   transition: width 0.4s var(--ease);
 }
 
 .si-note {
   font-size: 13px;
-  color: var(--ink-2);
   padding-top: 10px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid rgba(17, 22, 29, 0.1);
 }
 
 .diabetes-bento {
@@ -1457,8 +1555,8 @@ code {
 .d-cell {
   padding: 18px;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.035);
-  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.56);
+  border: 1px solid rgba(17, 22, 29, 0.1);
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -1470,7 +1568,6 @@ code {
 
 .d-sub {
   font-size: 10.5px;
-  color: var(--ink-3);
   letter-spacing: 0.12em;
 }
 
@@ -1479,11 +1576,9 @@ code {
   flex-direction: column;
   gap: 8px;
   font-size: 12.5px;
-  color: var(--ink-2);
 }
 
 .d-steps span {
-  color: #ffffff;
   font-weight: 700;
   margin-right: 8px;
 }
@@ -1500,14 +1595,13 @@ code {
   position: relative;
   padding-left: 18px;
   font-size: 14.5px;
-  color: var(--ink-2);
 }
 
 .codveda-bullets li::before {
   content: "•";
   position: absolute;
   left: 0;
-  color: #ffffff;
+  color: #11161d;
 }
 
 /* ==========================================================================
@@ -2223,14 +2317,18 @@ code {
   display: grid;
   place-items: center;
   font-size: 16px;
+  color: #11161d;
+  background: rgba(255, 255, 255, 0.56);
+  border: 1px solid rgba(17, 22, 29, 0.16);
+  box-shadow: 0 8px 20px -10px rgba(17, 22, 29, 0.2);
   cursor: pointer;
   transition: all 0.25s var(--ease);
 }
 
 .rail-btn:hover {
-  background: #ffffff;
-  color: #000000;
-  border-color: #ffffff;
+  background: #11161d;
+  color: #f4f6f9;
+  border-color: #11161d;
 }
 
 .rail {
@@ -2259,29 +2357,37 @@ code {
   scroll-snap-align: start;
   border-radius: var(--r-lg);
   padding: 16px;
+  background: linear-gradient(180deg, rgba(246, 248, 251, 0.92) 0%, rgba(230, 235, 241, 0.95) 100%);
+  border: 1px solid rgba(17, 22, 29, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 14px 36px -18px rgba(17, 22, 29, 0.22);
   display: flex;
   flex-direction: column;
   gap: 16px;
-  transition: transform 0.32s var(--ease), border-color 0.32s var(--ease);
+  transition: transform 0.32s var(--ease), border-color 0.32s var(--ease), box-shadow 0.32s var(--ease);
 }
 
 .rail-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(255, 255, 255, 0.32);
+  border-color: rgba(17, 22, 29, 0.28);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 20px 44px -18px rgba(17, 22, 29, 0.3);
 }
 
 .rail-thumb {
   aspect-ratio: 4 / 3;
   border-radius: 16px;
   background:
-    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.92) 75%),
-    #08080a;
-  border: 1px solid var(--line);
+    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.14), rgba(11, 15, 21, 0.94) 75%),
+    #10151c;
+  border: 1px solid rgba(17, 22, 29, 0.18);
   padding: 20px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  filter: brightness(0.84);
+  filter: brightness(0.92);
   transition: filter 0.32s var(--ease), transform 0.32s var(--ease);
 }
 
@@ -2292,7 +2398,14 @@ code {
 .rail-badge {
   font-size: 10.5px;
   letter-spacing: 0.14em;
-  color: var(--ink-3);
+  color: rgba(245, 245, 247, 0.56);
+}
+
+.section-work .rail-thumb .stat-num {
+  background: linear-gradient(180deg, #ffffff 10%, #cfd5de 55%, #8a94a3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .rail-metric {
@@ -2302,7 +2415,7 @@ code {
 .rail-metric-sub {
   font-size: 10.5px;
   letter-spacing: 0.12em;
-  color: var(--ink-2);
+  color: rgba(245, 245, 247, 0.72);
 }
 
 .rail-meta h4 {
